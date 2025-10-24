@@ -1,0 +1,13 @@
+footer {
+  background-color: #1e1e2f;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px 0;           
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.4);
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+
+footer p {
+  margin: 0;
+}
